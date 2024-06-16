@@ -1,1 +1,1 @@
-Welcome to the gdclone wiki!
+Welcome to the GDClone wiki!
