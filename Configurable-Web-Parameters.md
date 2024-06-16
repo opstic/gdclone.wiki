@@ -1,4 +1,3 @@
-# Configurable Parameters
 - `preload`: Query for level to preload, basically the search bar
 - `start_y`: Sets the starting Y position, useful when the level doesn't start at the ground
 - `start_scale`: Sets the starting camera scale
